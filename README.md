@@ -48,7 +48,7 @@ ollama list
 
 ~~~powershell
 cd "$HOME\Desktop"
-git clone https://github.com/S1nuso1d/test.git product_copy_ai
+git clone https://github.com/S1nuso1d/Product-Copy-AI.git product_copy_ai
 cd .\product_copy_ai
 ~~~
 
@@ -245,7 +245,7 @@ python scripts/run_submission_check.py --products examples/product_oven_dts024_1
 - pytest: **115 passed, 1 warning**;
 - ошибок тестирования нет.
 
-[Открыть GitHub Actions](https://github.com/S1nuso1d/test/actions/runs/42373934483)
+[Открыть GitHub Actions](https://github.com/S1nuso1d/Product-Copy-AI/actions/runs/42373934483)
 
 Тесты охватывают:
 
@@ -334,7 +334,7 @@ pyproject.toml             Зависимости и настройки
 
 ## Сдача тестового задания
 
-Репозиторий: https://github.com/S1nuso1d/test
+Репозиторий: https://github.com/S1nuso1d/Product-Copy-AI
 
 В письме работодателю укажи тему **«Тестовое задание — Даниил Татаринцев»**. Отправить ссылку можно ответом на исходное сообщение или на ermoshinais@souz-pribor.ru. Срок из полученного письма — **до 8 ноября 2026 года**.
 
